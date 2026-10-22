@@ -1,3 +1,0 @@
-../Core/Librerias/keypad.c:29:6:KEYPAD_Init	40	static
-../Core/Librerias/keypad.c:53:6:KEYPAD_GetKey	16	static
-../Core/Librerias/keypad.c:84:5:KEYPAD_GetInt	48	static

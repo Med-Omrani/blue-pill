@@ -1,0 +1,23 @@
+# STM32CubeIDE / Eclipse build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.cyclo
+*.prefs
+
+# IDE metadata
+.settings/
+.metadata/
+*.launch
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
