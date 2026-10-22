@@ -1,9 +1,10 @@
-# Crimp Fatigue Bench
+# Cable Endurance Bench
 
-Control firmware for a **cable-crimp fatigue test bench**: the operator enters the
-test parameters on a keypad, the OLED shows the cycles remaining and the estimated
-time, and a stepper motor drives the lever through a reciprocating flexion cycle —
-with emergency stop, guard interlock and hold-to-run enforced in the motion loop.
+Control firmware for a **cable endurance test bench**: repeated flexion cycles on
+crimped cable samples. The operator enters the test parameters on a keypad, the OLED
+shows the cycles remaining and the estimated time, and a stepper motor drives the
+lever through a reciprocating flexion cycle — with emergency stop, guard interlock
+and hold-to-run enforced in the motion loop.
 
 Designed during a final-year internship at **COFAT** (automotive wiring-harness
 manufacturer). The bench replaces a manual ±45° bending test, where results depended
@@ -13,8 +14,8 @@ on the operator's hand and could not be repeated.
 
 ## Why the bench exists
 
-A crimped connection fails progressively: repeated bending fatigues the crimp until
-resistance rises and the joint opens. The manual test — a technician bending the lug
+A crimped connection (*sertissage*) fails progressively: repeated bending fatigues
+the crimp until resistance rises and the joint opens. The manual test — a technician bending the lug
 by hand a number of times — has three problems that matter in series production:
 
 - **No repeatability.** Two operators produce two different strain histories.
